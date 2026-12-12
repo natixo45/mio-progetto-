@@ -5,4 +5,14 @@ body {
   margin: 40px auto;              /* spazio in alto e pagina al centro */
   padding: 0 16px;                /* spazio ai lati, utile sul telefono */
   line-height: 1.5;               /* spazio tra le righe */
+  background-color: white;        /* sfondo bianco */
+  color: blue;                    /* testo blu */
+}
+
+#ciao-button {
+  background-color: blue;         /* pulsante blu */
+  color: white;                   /* scritta bianca nel pulsante */
+  border: 2px solid blue;         /* bordo blu */
+  padding: 8px 16px;
+  cursor: pointer;
 }
